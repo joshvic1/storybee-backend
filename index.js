@@ -14,7 +14,7 @@ const PORT = process.env.PORT || 8000;
 
 // Middleware
 const allowedOrigins = [
-  "https://joshspot-stories.vercel.app", // ✅ Your frontend on Vercel
+  "https://storybee.vercel.app", // ✅ Your frontend on Vercel
   "https://joshspot.com",
   "https://www.joshspot.com",
   "http://localhost:3000", // ✅ Local dev
@@ -31,7 +31,7 @@ app.use(
     },
     methods: ["GET", "POST", "PUT", "DELETE"],
     credentials: true,
-  })
+  }),
 );
 
 app.use(express.json());

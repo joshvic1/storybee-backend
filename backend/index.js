@@ -13,10 +13,7 @@ const app = express();
 const PORT = process.env.PORT || 8000;
 
 // Middleware
-const allowedOrigins = [
-  "https://joshspot-stories.vercel.app",
-  "http://localhost:3000",
-];
+const allowedOrigins = ["https://storybee.vercel.app", "http://localhost:3000"];
 
 app.use(
   cors({
@@ -29,7 +26,7 @@ app.use(
     },
     methods: ["GET", "POST", "PUT", "DELETE"],
     credentials: true,
-  })
+  }),
 );
 
 app.use(express.json());
